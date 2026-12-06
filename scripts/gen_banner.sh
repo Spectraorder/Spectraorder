@@ -7,18 +7,18 @@ SCH=$(cat logo_scholar.txt); ORC=$(cat logo_orcid.txt); GML=$(cat logo_gmail.txt
 GLOBE="data:image/svg+xml;base64,$(printf '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#c9d5ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>' | base64 -w0)"
 LNK="data:image/svg+xml;base64,$(printf '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#3b8ee8"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 4.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>' | base64 -w0)"
 
-H=344; FADE0=256   # blue fades out from just above the badges
+H=296; FADE0=222   # blue fades out from just above the badges
 line(){ b=$1; a=$2; l=$3; n=$(( (900+2*l)/l*2 + 2 )); q=$((l/4)); h=$((l/2)); d="M0,$b Q$q,$((b-a)) $h,$b"; x=$h; for ((i=0;i<n;i++)); do x=$((x+h)); d="$d T$x,$b"; done; echo "$d"; }
 
 # typing line
-TY=230
+TY=196
 TL=("World models &amp; world action models" "Object-centric 3D representations" "Robots that work alongside people")
 TW=(350 330 330); TN=(34 33 33); TC=("#c9d5ff" "#7ff0dc" "#ffcf7a")
 
 # badges: label, width, icon
 BL=("Website" "Google Scholar" "LinkedIn" "ORCID" "Email")
 BW=(98 142 102 90 83); BI=("$GLOBE" "$SCH" "$LNK" "$ORC" "$GML")
-GAP=10; TOT=0; for w in "${BW[@]}"; do TOT=$((TOT+w)); done; TOT=$((TOT+GAP*4)); BX=$(( (900-TOT)/2 )); BY=268
+GAP=10; TOT=0; for w in "${BW[@]}"; do TOT=$((TOT+w)); done; TOT=$((TOT+GAP*4)); BX=$(( (900-TOT)/2 )); BY=218
 
 {
 cat <<EOF
@@ -59,16 +59,16 @@ cat <<EOF
 </defs>
 <g mask="url(#m)" clip-path="url(#rc)">
 <rect width="900" height="$H" fill="#2949a8"/>
-<path class="l" style="--l:-300px;animation-duration:14s;opacity:.10" d="$(line 276 14 300)"/>
-<path class="l" style="--l:-450px;animation-duration:19s;opacity:.16" d="$(line 290 16 450)"/>
-<path class="l" style="--l:-360px;animation-duration:11s;opacity:.12" d="$(line 304 12 360)"/>
-<path class="l" style="--l:-600px;animation-duration:24s;opacity:.20" d="$(line 318 18 600)"/>
-<path class="l" style="--l:-400px;animation-duration:16s;opacity:.10" d="$(line 332 10 400)"/>
+<path class="l" style="--l:-300px;animation-duration:14s;opacity:.10" d="$(line 240 14 300)"/>
+<path class="l" style="--l:-450px;animation-duration:19s;opacity:.16" d="$(line 252 16 450)"/>
+<path class="l" style="--l:-360px;animation-duration:11s;opacity:.12" d="$(line 264 12 360)"/>
+<path class="l" style="--l:-600px;animation-duration:24s;opacity:.20" d="$(line 276 18 600)"/>
+<path class="l" style="--l:-400px;animation-duration:16s;opacity:.10" d="$(line 288 10 400)"/>
 </g>
-<text class="n fi" x="450" y="64">Yiming Chen</text>
-<text class="d fi" x="450" y="112">Machine Learning PhD · Georgia Tech</text>
-<text class="i" x="450" y="156">Co-advised by Sidd Karamcheti and James Hays at Georgia Tech</text>
-<text class="i" x="450" y="180">Building robots that understand, predict, and act in the physical world alongside people</text>
+<text class="n fi" x="450" y="58">Yiming Chen</text>
+<text class="d fi" x="450" y="102">Machine Learning PhD · Georgia Tech</text>
+<text class="i" x="450" y="138">Co-advised by Sidd Karamcheti and James Hays at Georgia Tech</text>
+<text class="i" x="450" y="160">Building robots that understand, predict, and act in the physical world alongside people</text>
 EOF
 for i in 0 1 2; do L=${TW[$i]}; x=$((450 - L/2)); cat <<EOF
 <text class="ty" x="$x" y="$TY" textLength="$L" lengthAdjust="spacing" fill="${TC[$i]}" style="fill:${TC[$i]}" clip-path="url(#k$i)">${TL[$i]}</text>
