@@ -1,24 +1,31 @@
 # Hi, I'm Yiming Chen 👋
 
-I'm an **incoming PhD student** in [Prof. Sidd Karamcheti's](https://siddkaramcheti.com/) lab, and recently graduated with a Master's in Computer Science at **Georgia Tech**, specializing in Machine Learning, where I was a member of the Hays Lab advised by [Prof. James Hays](https://faculty.cc.gatech.edu/~hays/). My research interests are at the intersection of **computer vision** and **machine learning**, focusing on 3D scene understanding, generative modeling, and physical scene properties.
+I'm a **PhD student in Computer Science at Georgia Tech**, co-advised by [Prof. Sidd Karamcheti](https://www.siddkaramcheti.com/) and [Prof. James Hays](https://faculty.cc.gatech.edu/~hays/). I work on robots that understand, predict, and act in the physical world alongside people.
 
-Previously, I earned my Bachelor's in Computer Science and Mathematics at **NYU**, where I did research with [Prof. Gizem Kayar](https://wp.nyu.edu/courantinstituteofmathematicalsciences-gizemk/). I've had the opportunity to collaborate with **Google DeepMind** and **NVIDIA**, and interned at **Amazon Web Services**.
+Before my PhD, I did my Master's in Computer Science at **Georgia Tech** with Prof. James Hays, and my Bachelor's in Computer Science and Mathematics at **NYU**, where I did research with [Prof. Gizem Kayar](https://wp.nyu.edu/courantinstituteofmathematicalsciences-gizemk/). I've collaborated with **Google DeepMind** and **NVIDIA**, and interned at **Amazon Web Services**.
 
 🌐 [yimingchen.net](https://yimingchen.net/)
 
 ---
 
-## 🔬 Research Interests
+## 🔬 Research interests
 
-- **Generative modeling** — diffusion models, compositional & part-based image generation
-- **3D scene understanding** — CSG-based 3D asset generation, scene representation
-- **Multimodal learning** — audio-visual learning, slot attention, segmentation
+- **World models and world action models (WAMs)**: predicting how scenes change and acting on those predictions
+- **Object-centric representations**: scenes as objects with pose, shape, and relations, 3D enough to act on
+- **Human-robot collaboration**: robots that work with people on shared physical tasks
+
+## 📄 Recent work
+
+- [**Do Agentic Policies Need to Look at Every Step? Geometric Abstraction for Reasoning and Action**](https://geometric-abstraction.github.io/): CoRL 2026 Workshop on Agentic Robotics
+- [**Clink! Chop! Thud! Learning Object Sounds from Real-World Interactions**](https://clink-chop-thud.github.io/): ICCV 2025
+- [**Chimera: Compositional Image Generation using Part-based Concepting**](https://chimera-compositional-image-generation.vercel.app/): preprint
+- [**CSG-based ML-supported 3D Translation of Sketches into Game Assets for Game Designers**](https://spectraorder.github.io/CSG-3D-page/): The Visual Computer, 2025
 
 ## 🎓 Background
 
+- **Ph.D.** Computer Science, Georgia Tech (in progress)
 - **M.S.** Computer Science (ML), Georgia Tech
 - **B.S.** Computer Science & Mathematics, New York University
-- Research collaborations with **Google DeepMind** and **NVIDIA**; former intern at **Amazon Web Services**
 
 ## 🤝 Connect
 
