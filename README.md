@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://yimingchen.net/"><img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/60ea67f148311d4f794be557173c87f0e4ad6778/assets/banner.svg" width="100%" alt="Yiming Chen · Machine Learning PhD · Georgia Tech. Co-advised by Sidd Karamcheti and James Hays."></a>
+  <a href="https://yimingchen.net/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Spectraorder/Spectraorder/baf18dcdd23c1e4946c4fb48b555156052afa646/assets/banner-dark.svg"><img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/baf18dcdd23c1e4946c4fb48b555156052afa646/assets/banner-light.svg" width="100%" alt="Yiming Chen · Machine Learning PhD · Georgia Tech. Co-advised by Sidd Karamcheti and James Hays."></picture></a>
 </p>
 
 <br>
@@ -42,4 +42,4 @@
   <picture><img src="https://komarev.com/ghpvc/?username=Spectraorder&color=2949a8&style=flat-square" alt="Profile views"></picture>
 </p>
 
-<picture><img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/60ea67f148311d4f794be557173c87f0e4ad6778/assets/footer.svg" width="100%" alt=""></picture>
+<picture><img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/baf18dcdd23c1e4946c4fb48b555156052afa646/assets/footer.svg" width="100%" alt=""></picture>
