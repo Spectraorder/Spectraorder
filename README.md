@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=2949a8&height=180&section=header&text=Yiming%20Chen&fontColor=ffffff&fontSize=52&fontAlignY=36&animation=fadeIn&desc=Machine%20Learning%20PhD%20%C2%B7%20Georgia%20Tech&descAlignY=58&descSize=18" width="100%" alt="Yiming Chen · Machine Learning PhD · Georgia Tech">
+  <picture><img src="https://capsule-render.vercel.app/api?type=waving&color=2949a8&height=180&section=header&text=Yiming%20Chen&fontColor=ffffff&fontSize=52&fontAlignY=36&animation=fadeIn&desc=Machine%20Learning%20PhD%20%C2%B7%20Georgia%20Tech&descAlignY=58&descSize=18" width="100%" alt="Yiming Chen · Machine Learning PhD · Georgia Tech"></picture>
 </p>
 
 <p align="center">
@@ -59,7 +59,7 @@
 <br>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Spectraorder&color=2949a8&style=flat-square" alt="Profile views">
+  <picture><img src="https://komarev.com/ghpvc/?username=Spectraorder&color=2949a8&style=flat-square" alt="Profile views"></picture>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=2949a8&height=100&section=footer" width="100%" alt="">
+<picture><img src="https://capsule-render.vercel.app/api?type=waving&color=2949a8&height=100&section=footer" width="100%" alt=""></picture>
