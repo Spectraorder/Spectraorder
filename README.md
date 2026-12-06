@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://yimingchen.net/"><img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/main/assets/banner.svg?v=6" width="100%" alt="Yiming Chen · Machine Learning PhD · Georgia Tech"></a>
+  <a href="https://yimingchen.net/"><img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/e5650c32bcd277ec225f7cf45ead03773444b7cd/assets/banner.svg" width="100%" alt="Yiming Chen · Machine Learning PhD · Georgia Tech"></a>
 </p>
 
 <p align="center">
@@ -9,8 +9,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Spectraorder/Spectraorder/main/assets/typing-dark.svg">
-    <img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/main/assets/typing-light.svg" width="520" alt="World models and world action models · Object-centric 3D representations · Robots that work alongside people">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Spectraorder/Spectraorder/e5650c32bcd277ec225f7cf45ead03773444b7cd/assets/typing-dark.svg">
+    <img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/e5650c32bcd277ec225f7cf45ead03773444b7cd/assets/typing-light.svg" width="520" alt="World models and world action models · Object-centric 3D representations · Robots that work alongside people">
   </picture>
 </p>
 
@@ -62,4 +62,4 @@
   <picture><img src="https://komarev.com/ghpvc/?username=Spectraorder&color=2949a8&style=flat-square" alt="Profile views"></picture>
 </p>
 
-<picture><img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/main/assets/footer.svg?v=5" width="100%" alt=""></picture>
+<picture><img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/e5650c32bcd277ec225f7cf45ead03773444b7cd/assets/footer.svg" width="100%" alt=""></picture>
