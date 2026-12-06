@@ -1,9 +1,9 @@
 <p align="center">
-  <picture><img src="https://capsule-render.vercel.app/api?type=waving&color=2949a8&height=220&section=header&text=Yiming%20Chen&fontColor=ffffff&fontSize=52&fontAlignY=30&animation=fadeIn&desc=Machine%20Learning%20PhD%20%C2%B7%20Georgia%20Tech&descAlignY=55&descSize=18" width="100%" alt="Yiming Chen · Machine Learning PhD · Georgia Tech"></picture>
+  <a href="https://yimingchen.net/"><img src="https://capsule-render.vercel.app/api?type=waving&color=2949a8&height=220&section=header&text=Yiming%20Chen&fontColor=ffffff&fontSize=52&fontAlignY=30&animation=fadeIn&desc=Machine%20Learning%20PhD%20%C2%B7%20Georgia%20Tech&descAlignY=55&descSize=18" width="100%" alt="Yiming Chen · Machine Learning PhD · Georgia Tech"></a>
 </p>
 
 <p align="center">
-  Co-advised by <a href="https://www.siddkaramcheti.com/">Sidd Karamcheti</a> and <a href="https://faculty.cc.gatech.edu/~hays/">James Hays</a><br>
+  PhD student at <a href="https://www.gatech.edu/">Georgia Tech</a>, co-advised by <a href="https://www.siddkaramcheti.com/">Sidd Karamcheti</a> and <a href="https://faculty.cc.gatech.edu/~hays/">James Hays</a><br>
   Building robots that understand, predict, and act in the physical world alongside people
 </p>
 
