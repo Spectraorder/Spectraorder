@@ -7,7 +7,7 @@ SCH=$(cat logo_scholar.txt); ORC=$(cat logo_orcid.txt); GML=$(cat logo_gmail.txt
 GLOBE="data:image/svg+xml;base64,$(printf '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#c9d5ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>' | base64 -w0)"
 LNK="data:image/svg+xml;base64,$(printf '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#3b8ee8"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 4.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>' | base64 -w0)"
 
-H=400; FADE0=312   # fade covers the last 88px, same length as before
+H=344; FADE0=256   # blue fades out from just above the badges
 line(){ b=$1; a=$2; l=$3; n=$(( (900+2*l)/l*2 + 2 )); q=$((l/4)); h=$((l/2)); d="M0,$b Q$q,$((b-a)) $h,$b"; x=$h; for ((i=0;i<n;i++)); do x=$((x+h)); d="$d T$x,$b"; done; echo "$d"; }
 
 # typing line
@@ -59,11 +59,11 @@ cat <<EOF
 </defs>
 <g mask="url(#m)" clip-path="url(#rc)">
 <rect width="900" height="$H" fill="#2949a8"/>
-<path class="l" style="--l:-300px;animation-duration:14s;opacity:.10" d="$(line 322 14 300)"/>
-<path class="l" style="--l:-450px;animation-duration:19s;opacity:.16" d="$(line 338 16 450)"/>
-<path class="l" style="--l:-360px;animation-duration:11s;opacity:.12" d="$(line 354 12 360)"/>
-<path class="l" style="--l:-600px;animation-duration:24s;opacity:.20" d="$(line 370 18 600)"/>
-<path class="l" style="--l:-400px;animation-duration:16s;opacity:.10" d="$(line 386 10 400)"/>
+<path class="l" style="--l:-300px;animation-duration:14s;opacity:.10" d="$(line 276 14 300)"/>
+<path class="l" style="--l:-450px;animation-duration:19s;opacity:.16" d="$(line 290 16 450)"/>
+<path class="l" style="--l:-360px;animation-duration:11s;opacity:.12" d="$(line 304 12 360)"/>
+<path class="l" style="--l:-600px;animation-duration:24s;opacity:.20" d="$(line 318 18 600)"/>
+<path class="l" style="--l:-400px;animation-duration:16s;opacity:.10" d="$(line 332 10 400)"/>
 </g>
 <text class="n fi" x="450" y="64">Yiming Chen</text>
 <text class="d fi" x="450" y="112">Machine Learning PhD · Georgia Tech</text>
@@ -78,7 +78,7 @@ done
 echo '<g class="bd">'
 x=$BX
 for i in 0 1 2 3 4; do w=${BW[$i]}; lw=$((w-46)); cat <<EOF
-<rect x="$x" y="$BY" width="$w" height="32" rx="6" fill="#0d1117" fill-opacity=".45"/>
+<rect x="$x" y="$BY" width="$w" height="32" rx="6" fill="#0d1117" fill-opacity=".6"/>
 <image x="$((x+12))" y="$((BY+8))" width="16" height="16" href="${BI[$i]}"/>
 <text class="b" x="$((x+34))" y="$((BY+17))" textLength="$lw" lengthAdjust="spacing">${BL[$i]}</text>
 EOF
