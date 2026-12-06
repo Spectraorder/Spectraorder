@@ -35,9 +35,9 @@ for f in get(f"https://api.github.com/repos/{REPO}/contents/_news"):
     items.append((date.fromisoformat(d.group(1)), body))
 
 items.sort(reverse=True)
-rows = "\n".join(f"| {d.strftime('%b %Y')} | {b} |" for d, b in items[:LIMIT])
+rows = "\n".join(f"- **{d.strftime('%b %Y')}** — {b}" for d, b in items[:LIMIT])
 block = (
-    f"{START}\n| | |\n|:--|:--|\n{rows}\n\n"
+    f"{START}\n{rows}\n\n"
     f"<sub>More on <a href=\"https://yimingchen.net/\">yimingchen.net</a></sub>\n{END}"
 )
 
