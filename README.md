@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=1f6feb&height=180&section=header&text=Yiming%20Chen&fontColor=ffffff&fontSize=52&fontAlignY=36&animation=fadeIn&desc=Machine%20Learning%20PhD%20%C2%B7%20Georgia%20Tech&descAlignY=58&descSize=18" width="100%" alt="Yiming Chen · Machine Learning PhD · Georgia Tech">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=2949a8&height=180&section=header&text=Yiming%20Chen&fontColor=ffffff&fontSize=52&fontAlignY=36&animation=fadeIn&desc=Machine%20Learning%20PhD%20%C2%B7%20Georgia%20Tech&descAlignY=58&descSize=18" width="100%" alt="Yiming Chen · Machine Learning PhD · Georgia Tech">
 </p>
 
 <p align="center">
@@ -8,11 +8,14 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&pause=1200&color=1F6FEB&center=true&vCenter=true&width=520&lines=World+models+%26+world+action+models;Object-centric+3D+representations;Robots+that+work+alongside+people" alt="World models and world action models · Object-centric 3D representations · Robots that work alongside people">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&pause=1200&color=9DB1FF&center=true&vCenter=true&width=520&lines=World+models+%26+world+action+models;Object-centric+3D+representations;Robots+that+work+alongside+people">
+    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&pause=1200&color=2949A8&center=true&vCenter=true&width=520&lines=World+models+%26+world+action+models;Object-centric+3D+representations;Robots+that+work+alongside+people" alt="World models and world action models · Object-centric 3D representations · Robots that work alongside people">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://yimingchen.net/"><img src="https://img.shields.io/badge/Website-yimingchen.net-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://yimingchen.net/"><img src="https://img.shields.io/badge/Website-yimingchen.net-2949a8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://scholar.google.com/citations?user=YnFTpL8AAAAJ"><img src="https://img.shields.io/badge/Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
   <a href="https://www.linkedin.com/in/yiming-chen-b8447122a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://orcid.org/0009-0006-9016-6646"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
@@ -51,15 +54,8 @@
 <sub>More on <a href="https://yimingchen.net/">yimingchen.net</a></sub>
 <!-- NEWS:END -->
 
-### 🐍 Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Spectraorder/Spectraorder/output/github-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/output/github-snake.svg" width="100%" alt="Contribution graph being eaten by a snake">
-</picture>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Spectraorder&color=1f6feb&style=flat-square" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=Spectraorder&color=2949a8&style=flat-square" alt="Profile views">
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1f6feb&height=100&section=footer" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=2949a8&height=100&section=footer" width="100%" alt="">
