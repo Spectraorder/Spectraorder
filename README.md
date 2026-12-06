@@ -1,9 +1,11 @@
 <p align="center">
-  <a href="https://yimingchen.net/"><img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/main/assets/banner.svg?v=3" width="100%" alt="Yiming Chen · Machine Learning PhD · Georgia Tech"></a>
+  <a href="https://yimingchen.net/"><img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/main/assets/banner.svg?v=4" width="100%" alt="Yiming Chen"></a>
 </p>
 
+<h3 align="center">Machine Learning PhD · <a href="https://www.gatech.edu/">Georgia Tech</a></h3>
+
 <p align="center">
-  PhD student at <a href="https://www.gatech.edu/">Georgia Tech</a>, co-advised by <a href="https://www.siddkaramcheti.com/">Sidd Karamcheti</a> and <a href="https://faculty.cc.gatech.edu/~hays/">James Hays</a><br>
+  Co-advised by <a href="https://www.siddkaramcheti.com/">Sidd Karamcheti</a> and <a href="https://faculty.cc.gatech.edu/~hays/">James Hays</a><br>
   Building robots that understand, predict, and act in the physical world alongside people
 </p>
 
