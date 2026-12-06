@@ -41,6 +41,14 @@
 ### 📰 News
 
 <!-- NEWS:START -->
+| | |
+|:--|:--|
+| Oct 2026 | Our paper, "[Do Agentic Policies Need to Look at Every Step? Geometric Abstraction for Reasoning and Action](https://geometric-abstraction.github.io/)," has been accepted for a poster presentation at the CoRL 2026 Workshop on Agentic Robotics! 🎉 |
+| Feb 2026 | I'm incredibly excited to announce that I will be joining [Prof. Sidd Karamcheti's](https://www.siddkaramcheti.com/) lab in Fall 2026 as a PhD student! 🎓 |
+| Sep 2025 | Our paper, "Chimera: Compositional Image Generation using Part-based Concepting," has been submitted to ICLR 2026! 🤞 |
+| Jun 2025 | Our paper, "Clink! Chop! Thud! - Learning Object Sounds from Real-World Interactions," has been accepted at ICCV 2025! 🎉 |
+
+<sub>More on <a href="https://yimingchen.net/">yimingchen.net</a></sub>
 <!-- NEWS:END -->
 
 <p align="center">
