@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Builds the all-in-one profile banner: name, subtitle, intro, typing line, badges, drifting lines, bottom fade.
-# Usage: [TYPE_COLORS="#a #b #c"] [PANEL= NAME_COLOR= SUB_COLOR= INTRO_COLOR= LINE_COLOR= HL_COLOR= GT_COLOR=] gen_banner.sh OUT.svg   (run where logo_*.txt live)
+# Usage: [TYPE_COLORS="#a #b #c"] [PANEL=#hex|none OUTLINE=#hex NAME_COLOR= SUB_COLOR= INTRO_COLOR= LINE_COLOR= HL_COLOR= GT_COLOR=] gen_banner.sh OUT.svg   (run where logo_*.txt live)
 set -e
 OUT=$1
 SCH=$(cat logo_scholar.txt); ORC=$(cat logo_orcid.txt); GML=$(cat logo_gmail.txt)
@@ -61,6 +61,7 @@ cat <<EOF
 </defs>
 <g mask="url(#m)" clip-path="url(#rc)">
 <rect width="900" height="$H" fill="${PANEL:-#2949a8}"/>
+$([ -n "$OUTLINE" ] && echo "<path d=\"M0.75,$H V12.75 A12,12 0 0 1 12.75,0.75 H887.25 A12,12 0 0 1 899.25,12.75 V$H\" fill=\"none\" stroke=\"$OUTLINE\" stroke-width=\"1.5\"/>")
 <path class="l" style="--l:-300px;animation-duration:14s;opacity:.24" d="$(line 120 16 300)"/>
 <path class="l" style="--l:-450px;animation-duration:19s;opacity:.34" d="$(line 150 18 450)"/>
 <path class="l" style="--l:-360px;animation-duration:11s;opacity:.28" d="$(line 182 14 360)"/>

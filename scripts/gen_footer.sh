@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Footer that mirrors the banner: transparent at the top, fading into the blue panel, drifting lines.
-# Usage: [PANEL=#hex LINE_COLOR=#hex] gen_footer.sh OUT.svg
+# Usage: [PANEL=#hex|none LINE_COLOR=#hex OUTLINE=#hex] gen_footer.sh OUT.svg
 set -e
 H=96
 line(){ b=$1; a=$2; l=$3; n=$(( (900+2*l)/l*2 + 2 )); q=$((l/4)); h=$((l/2)); d="M0,$b Q$q,$((b-a)) $h,$b"; x=$h; for ((i=0;i<n;i++)); do x=$((x+h)); d="$d T$x,$b"; done; echo "$d"; }
@@ -14,6 +14,7 @@ cat > "$1" <<SVG
 </defs>
 <g mask="url(#m)" clip-path="url(#rc)">
 <rect width="900" height="$H" fill="${PANEL:-#2949a8}"/>
+$([ -n "$OUTLINE" ] && echo "<path d=\"M0.75,0 V$((H-13)).25 A12,12 0 0 0 12.75,$((H-1)).25 H887.25 A12,12 0 0 0 899.25,$((H-13)).25 V0\" fill=\"none\" stroke=\"$OUTLINE\" stroke-width=\"1.5\"/>")
 <path class="l" style="--l:-450px;animation-duration:19s;opacity:.34" d="$(line 46 16 450)"/>
 <path class="l" style="--l:-360px;animation-duration:11s;opacity:.28" d="$(line 62 12 360)"/>
 <path class="l" style="--l:-600px;animation-duration:24s;opacity:.40" d="$(line 78 18 600)"/>
