@@ -44,7 +44,6 @@
 <br>
 
 <p align="center">
-  <picture><img src="https://komarev.com/ghpvc/?username=Spectraorder&color=2949a8&style=flat-square" alt="Profile views"></picture>
+  <picture><img width="169" src="https://komarev.com/ghpvc/?username=Spectraorder&color=2949a8&style=flat-square" alt="Profile views"></picture><br>
+  <picture><img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/c529f5b59bb226ee40252f658012a7825d7d3d11/assets/footer.svg" width="100%" alt=""></picture>
 </p>
-
-<picture><img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/c529f5b59bb226ee40252f658012a7825d7d3d11/assets/footer.svg" width="100%" alt=""></picture>
