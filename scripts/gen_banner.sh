@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Builds the all-in-one profile banner: name, subtitle, intro, typing line, badges, drifting lines, bottom fade.
-# Usage: [TYPE_COLORS="#a #b #c"] [PANEL=#hex|none OUTLINE=#hex NAME_COLOR= SUB_COLOR= INTRO_COLOR= LINE_COLOR= HL_COLOR= GT_COLOR=] gen_banner.sh OUT.svg   (run where logo_*.txt live)
+# Usage: [TYPE_COLORS="#a #b #c"] [PANEL=#hex|none OUTLINE=#hex SIDE_FADE=1 NAME_COLOR= SUB_COLOR= INTRO_COLOR= LINE_COLOR= HL_COLOR= GT_COLOR=] gen_banner.sh OUT.svg   (run where logo_*.txt live)
 set -e
 OUT=$1
 SCH=$(cat logo_scholar.txt); ORC=$(cat logo_orcid.txt); GML=$(cat logo_gmail.txt)
@@ -55,10 +55,13 @@ cat <<EOF
 <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="$FADE0" x2="0" y2="$H"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
 <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="$H"><rect width="900" height="$H" fill="url(#g)"/></mask>
 <clipPath id="rc"><rect width="900" height="$((H+20))" rx="12"/></clipPath>
+<linearGradient id="gh" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0"><stop offset="0" stop-color="#000"/><stop offset=".14" stop-color="#fff"/><stop offset=".86" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<mask id="mh" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="$H"><rect width="900" height="$H" fill="url(#gh)"/></mask>
 EOF
 for i in 0 1 2; do L=${TW[$i]}; x=$((450 - L/2)); echo "<clipPath id=\"k$i\"><rect id=\"r$i\" class=\"r\" x=\"$x\" y=\"$((TY-20))\" width=\"$L\" height=\"40\"/></clipPath>"; done
 cat <<EOF
 </defs>
+<g$([ -n "$SIDE_FADE" ] && echo ' mask="url(#mh)"')>
 <g mask="url(#m)" clip-path="url(#rc)">
 <rect width="900" height="$H" fill="${PANEL:-#2949a8}"/>
 $([ -n "$OUTLINE" ] && echo "<path d=\"M0.75,$H V12.75 A12,12 0 0 1 12.75,0.75 H887.25 A12,12 0 0 1 899.25,12.75 V$H\" fill=\"none\" stroke=\"$OUTLINE\" stroke-width=\"1.5\"/>")
@@ -67,6 +70,7 @@ $([ -n "$OUTLINE" ] && echo "<path d=\"M0.75,$H V12.75 A12,12 0 0 1 12.75,0.75 H
 <path class="l" style="--l:-360px;animation-duration:11s;opacity:.28" d="$(line 182 14 360)"/>
 <path class="l" style="--l:-600px;animation-duration:24s;opacity:.40" d="$(line 214 20 600)"/>
 <path class="l" style="--l:-400px;animation-duration:16s;opacity:.30" d="$(line 228 12 400)"/>
+</g>
 </g>
 <text class="n fi" x="450" y="58">Yiming Chen</text>
 <text class="d fi" x="450" y="102">Machine Learning PhD · <tspan class="gt">Georgia Tech</tspan></text>
