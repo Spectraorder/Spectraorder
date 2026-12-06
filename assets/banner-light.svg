@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 296" width="900" height="296" role="img" aria-label="Yiming Chen · Machine Learning PhD · Georgia Tech · Co-advised by Sidd Karamcheti and James Hays · Website, Google Scholar, LinkedIn, ORCID, Email">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#fff;text-anchor:middle;dominant-baseline:middle}
+.fi{opacity:0;animation:f 1.2s ease-in-out forwards}
+.n{font-size:52px;font-weight:700}
+.d{font-size:19px;font-weight:500;animation-delay:.15s}
+.i{font-size:15px;opacity:0;animation:fi 1.2s ease-in-out .3s forwards}
+.b{font-size:14px;text-anchor:start}
+.bd{opacity:0;animation:f 1.2s ease-in-out .45s forwards}
+@keyframes f{to{opacity:1}}
+@keyframes fi{to{opacity:.88}}
+.l{fill:none;stroke:#fff;stroke-width:1.5;animation:s linear infinite}
+@keyframes s{to{transform:translateX(var(--l))}}
+.ty{font-size:20px;font-weight:600;text-anchor:start}
+.r,.c{transform-box:fill-box;transform-origin:0 50%;animation-duration:12s;animation-iteration-count:infinite}
+.k{animation:blink 1s steps(1,end) infinite}
+@keyframes blink{50%{opacity:0}}
+#r0{animation-name:t0;animation-delay:0s;transform:scaleX(0)}
+#c0{animation-name:m0;animation-delay:0s;opacity:0}
+@keyframes t0{0%{transform:scaleX(0);animation-timing-function:steps(34,end)}11%{transform:scaleX(1)}27%{transform:scaleX(1);animation-timing-function:steps(34,end)}31%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+@keyframes m0{0%{opacity:1;transform:translateX(0);animation-timing-function:steps(34,end)}11%{transform:translateX(350px)}27%{transform:translateX(350px);animation-timing-function:steps(34,end)}31%{opacity:1;transform:translateX(0)}31.1%{opacity:0}100%{opacity:0}}
+#r1{animation-name:t1;animation-delay:4s;transform:scaleX(0)}
+#c1{animation-name:m1;animation-delay:4s;opacity:0}
+@keyframes t1{0%{transform:scaleX(0);animation-timing-function:steps(33,end)}11%{transform:scaleX(1)}27%{transform:scaleX(1);animation-timing-function:steps(33,end)}31%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+@keyframes m1{0%{opacity:1;transform:translateX(0);animation-timing-function:steps(33,end)}11%{transform:translateX(330px)}27%{transform:translateX(330px);animation-timing-function:steps(33,end)}31%{opacity:1;transform:translateX(0)}31.1%{opacity:0}100%{opacity:0}}
+#r2{animation-name:t2;animation-delay:8s;transform:scaleX(0)}
+#c2{animation-name:m2;animation-delay:8s;opacity:0}
+@keyframes t2{0%{transform:scaleX(0);animation-timing-function:steps(33,end)}11%{transform:scaleX(1)}27%{transform:scaleX(1);animation-timing-function:steps(33,end)}31%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+@keyframes m2{0%{opacity:1;transform:translateX(0);animation-timing-function:steps(33,end)}11%{transform:translateX(330px)}27%{transform:translateX(330px);animation-timing-function:steps(33,end)}31%{opacity:1;transform:translateX(0)}31.1%{opacity:0}100%{opacity:0}}
+</style>
+<defs>
+<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="118" x2="0" y2="296"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="296"><rect width="900" height="296" fill="url(#g)"/></mask>
+<clipPath id="rc"><rect width="900" height="316" rx="12"/></clipPath>
+<clipPath id="k0"><rect id="r0" class="r" x="275" y="176" width="350" height="40"/></clipPath>
+<clipPath id="k1"><rect id="r1" class="r" x="285" y="176" width="330" height="40"/></clipPath>
+<clipPath id="k2"><rect id="r2" class="r" x="285" y="176" width="330" height="40"/></clipPath>
+</defs>
+<g mask="url(#m)" clip-path="url(#rc)">
+<rect width="900" height="296" fill="#2949a8"/>
+<path class="l" style="--l:-300px;animation-duration:14s;opacity:.10" d="M0,240 Q75,226 150,240 T300,240 T450,240 T600,240 T750,240 T900,240 T1050,240 T1200,240 T1350,240 T1500,240 T1650,240 T1800,240 T1950,240"/>
+<path class="l" style="--l:-450px;animation-duration:19s;opacity:.16" d="M0,252 Q112,236 225,252 T450,252 T675,252 T900,252 T1125,252 T1350,252 T1575,252 T1800,252 T2025,252 T2250,252 T2475,252"/>
+<path class="l" style="--l:-360px;animation-duration:11s;opacity:.12" d="M0,264 Q90,252 180,264 T360,264 T540,264 T720,264 T900,264 T1080,264 T1260,264 T1440,264 T1620,264 T1800,264 T1980,264"/>
+<path class="l" style="--l:-600px;animation-duration:24s;opacity:.20" d="M0,276 Q150,258 300,276 T600,276 T900,276 T1200,276 T1500,276 T1800,276 T2100,276 T2400,276 T2700,276"/>
+<path class="l" style="--l:-400px;animation-duration:16s;opacity:.10" d="M0,288 Q100,278 200,288 T400,288 T600,288 T800,288 T1000,288 T1200,288 T1400,288 T1600,288 T1800,288 T2000,288 T2200,288"/>
+</g>
+<text class="n fi" x="450" y="58">Yiming Chen</text>
+<text class="d fi" x="450" y="102">Machine Learning PhD · Georgia Tech</text>
+<text class="i" x="450" y="138">Co-advised by Sidd Karamcheti and James Hays at Georgia Tech</text>
+<text class="i" x="450" y="160">Building robots that understand, predict, and act in the physical world alongside people</text>
+<text class="ty" x="275" y="196" textLength="350" lengthAdjust="spacing" fill="#1e3a8a" style="fill:#1e3a8a" clip-path="url(#k0)">World models &amp; world action models</text>
+<g id="c0" class="c"><rect class="k" x="277" y="184" width="2" height="24" fill="#1e3a8a"/></g>
+<text class="ty" x="285" y="196" textLength="330" lengthAdjust="spacing" fill="#0f5f58" style="fill:#0f5f58" clip-path="url(#k1)">Object-centric 3D representations</text>
+<g id="c1" class="c"><rect class="k" x="287" y="184" width="2" height="24" fill="#0f5f58"/></g>
+<text class="ty" x="285" y="196" textLength="330" lengthAdjust="spacing" fill="#8a3f05" style="fill:#8a3f05" clip-path="url(#k2)">Robots that work alongside people</text>
+<g id="c2" class="c"><rect class="k" x="287" y="184" width="2" height="24" fill="#8a3f05"/></g>
+<g class="bd">
+<rect x="172" y="218" width="98" height="32" rx="6" fill="#0d1117" fill-opacity=".6"/>
+<image x="184" y="226" width="16" height="16" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYzlkNWZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0xMiAyYTE0LjUgMTQuNSAwIDAgMCAwIDIwIDE0LjUgMTQuNSAwIDAgMCAwLTIwIi8+PHBhdGggZD0iTTIgMTJoMjAiLz48L3N2Zz4="/>
+<text class="b" x="206" y="235" textLength="52" lengthAdjust="spacing">Website</text>
+<rect x="280" y="218" width="142" height="32" rx="6" fill="#0d1117" fill-opacity=".6"/>
+<image x="292" y="226" width="16" height="16" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjNDI4NWY0IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+R29vZ2xlIFNjaG9sYXI8L3RpdGxlPjxwYXRoIGQ9Ik01LjI0MiAxMy43NjlMMCA5LjUgMTIgMGwxMiA5LjUtNS4yNDIgNC4yNjlDMTcuNTQ4IDExLjI0OSAxNC45NzggOS41IDEyIDkuNWMtMi45NzcgMC01LjU0OCAxLjc0OC02Ljc1OCA0LjI2OXpNMTIgMTBhNyA3IDAgMSAwIDAgMTQgNyA3IDAgMCAwIDAtMTR6Ii8+PC9zdmc+"/>
+<text class="b" x="314" y="235" textLength="96" lengthAdjust="spacing">Google Scholar</text>
+<rect x="432" y="218" width="102" height="32" rx="6" fill="#0d1117" fill-opacity=".6"/>
+<image x="444" y="226" width="16" height="16" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNiOGVlOCI+PHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNC40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+"/>
+<text class="b" x="466" y="235" textLength="56" lengthAdjust="spacing">LinkedIn</text>
+<rect x="544" y="218" width="90" height="32" rx="6" fill="#0d1117" fill-opacity=".6"/>
+<image x="556" y="226" width="16" height="16" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjYTZjZTM5IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+T1JDSUQ8L3RpdGxlPjxwYXRoIGQ9Ik0xMiAwQzUuMzcyIDAgMCA1LjM3MiAwIDEyczUuMzcyIDEyIDEyIDEyIDEyLTUuMzcyIDEyLTEyUzE4LjYyOCAwIDEyIDB6TTcuMzY5IDQuMzc4Yy41MjUgMCAuOTQ3LjQzMS45NDcuOTQ3cy0uNDIyLjk0Ny0uOTQ3Ljk0N2EuOTUuOTUgMCAwIDEtLjk0Ny0uOTQ3YzAtLjUyNS40MjItLjk0Ny45NDctLjk0N3ptLS43MjIgMy4wMzhoMS40NDR2MTAuMDQxSDYuNjQ3VjcuNDE2em0zLjU2MiAwaDMuOWMzLjcxMiAwIDUuMzQ0IDIuNjUzIDUuMzQ0IDUuMDI1IDAgMi41NzgtMi4wMTYgNS4wMjUtNS4zMjUgNS4wMjVoLTMuOTE5VjcuNDE2em0xLjQ0NCAxLjMwM3Y3LjQ0NGgyLjI5N2MzLjI3MiAwIDQuMDIyLTIuNDg0IDQuMDIyLTMuNzIyIDAtMi4wMTYtMS4yODQtMy43MjItNC4wOTctMy43MjJoLTIuMjIyeiIvPjwvc3ZnPg=="/>
+<text class="b" x="578" y="235" textLength="44" lengthAdjust="spacing">ORCID</text>
+<rect x="644" y="218" width="83" height="32" rx="6" fill="#0d1117" fill-opacity=".6"/>
+<image x="656" y="226" width="16" height="16" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjZWE0MzM1IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+R21haWw8L3RpdGxlPjxwYXRoIGQ9Ik0yNCA1LjQ1N3YxMy45MDljMCAuOTA0LS43MzIgMS42MzYtMS42MzYgMS42MzZoLTMuODE5VjExLjczTDEyIDE2LjY0bC02LjU0NS00LjkxdjkuMjczSDEuNjM2QTEuNjM2IDEuNjM2IDAgMCAxIDAgMTkuMzY2VjUuNDU3YzAtMi4wMjMgMi4zMDktMy4xNzggMy45MjctMS45NjRMNS40NTUgNC42NCAxMiA5LjU0OGw2LjU0NS00LjkxIDEuNTI4LTEuMTQ1QzIxLjY5IDIuMjggMjQgMy40MzQgMjQgNS40NTd6Ii8+PC9zdmc+"/>
+<text class="b" x="678" y="235" textLength="37" lengthAdjust="spacing">Email</text>
+</g>
+</svg>

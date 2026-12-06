@@ -29,7 +29,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 @keyframes m2{0%{opacity:1;transform:translateX(0);animation-timing-function:steps(33,end)}11%{transform:translateX(330px)}27%{transform:translateX(330px);animation-timing-function:steps(33,end)}31%{opacity:1;transform:translateX(0)}31.1%{opacity:0}100%{opacity:0}}
 </style>
 <defs>
-<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="222" x2="0" y2="296"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="118" x2="0" y2="296"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
 <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="296"><rect width="900" height="296" fill="url(#g)"/></mask>
 <clipPath id="rc"><rect width="900" height="316" rx="12"/></clipPath>
 <clipPath id="k0"><rect id="r0" class="r" x="275" y="176" width="350" height="40"/></clipPath>

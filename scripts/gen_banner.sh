@@ -1,19 +1,19 @@
 #!/usr/bin/env bash
 # Builds the all-in-one profile banner: name, subtitle, intro, typing line, badges, drifting lines, bottom fade.
-# Usage: gen_hero.sh OUT.svg   (run from the scratchpad dir that holds logo_*.txt)
+# Usage: [TYPE_COLORS="#a #b #c"] gen_banner.sh OUT.svg   (run where logo_*.txt live)
 set -e
 OUT=$1
 SCH=$(cat logo_scholar.txt); ORC=$(cat logo_orcid.txt); GML=$(cat logo_gmail.txt)
 GLOBE="data:image/svg+xml;base64,$(printf '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#c9d5ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>' | base64 -w0)"
 LNK="data:image/svg+xml;base64,$(printf '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#3b8ee8"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 4.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>' | base64 -w0)"
 
-H=296; FADE0=222   # blue fades out from just above the badges
+H=296; FADE0=${FADE0:-118}   # blue starts fading above the intro lines
 line(){ b=$1; a=$2; l=$3; n=$(( (900+2*l)/l*2 + 2 )); q=$((l/4)); h=$((l/2)); d="M0,$b Q$q,$((b-a)) $h,$b"; x=$h; for ((i=0;i<n;i++)); do x=$((x+h)); d="$d T$x,$b"; done; echo "$d"; }
 
 # typing line
 TY=196
 TL=("World models &amp; world action models" "Object-centric 3D representations" "Robots that work alongside people")
-TW=(350 330 330); TN=(34 33 33); TC=("#c9d5ff" "#7ff0dc" "#ffcf7a")
+TW=(350 330 330); TN=(34 33 33); read -r -a TC <<< "${TYPE_COLORS:-#c9d5ff #7ff0dc #ffcf7a}"
 
 # badges: label, width, icon
 BL=("Website" "Google Scholar" "LinkedIn" "ORCID" "Email")
