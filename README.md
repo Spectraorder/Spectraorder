@@ -36,40 +36,14 @@
 
 ### 📄 Selected work
 
-<table>
-  <tr>
-    <td width="240"><a href="https://geometric-abstraction.github.io/"><img src="https://yimingchen.net/assets/img/publication_preview/geometric-abstraction-preview.jpg" width="240" alt="Geometric Abstraction preview"></a></td>
-    <td valign="top">
-      <a href="https://geometric-abstraction.github.io/"><b>Do Agentic Policies Need to Look at Every Step? Geometric Abstraction for Reasoning and Action</b></a><br>
-      <sub>CoRL 2026 Workshop on Agentic Robotics</sub><br><br>
-      <a href="https://geometric-abstraction.github.io/">Project</a> · <a href="https://arxiv.org/abs/2611.05058">arXiv</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="240"><a href="https://clink-chop-thud.github.io/"><img src="https://yimingchen.net/assets/img/publication_preview/clink-teaser.png" width="240" alt="Clink! Chop! Thud! teaser"></a></td>
-    <td valign="top">
-      <a href="https://clink-chop-thud.github.io/"><b>Clink! Chop! Thud! Learning Object Sounds from Real-World Interactions</b></a><br>
-      <sub>ICCV 2025</sub><br><br>
-      <a href="https://clink-chop-thud.github.io/">Project</a> · <a href="https://arxiv.org/abs/2510.02313">arXiv</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="240"><a href="https://chimera-compositional-image-generation.vercel.app/"><img src="https://yimingchen.net/assets/img/publication_preview/chimera-teaser.png" width="240" alt="Chimera teaser"></a></td>
-    <td valign="top">
-      <a href="https://chimera-compositional-image-generation.vercel.app/"><b>Chimera: Compositional Image Generation using Part-based Concepting</b></a><br>
-      <sub>Preprint</sub><br><br>
-      <a href="https://chimera-compositional-image-generation.vercel.app/">Project</a> · <a href="https://arxiv.org/abs/2510.18083">arXiv</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="240"><a href="https://spectraorder.github.io/CSG-3D-page/"><img src="https://yimingchen.net/assets/img/publication_preview/csg-teaser.png" width="240" alt="CSG sketch-to-3D teaser"></a></td>
-    <td valign="top">
-      <a href="https://spectraorder.github.io/CSG-3D-page/"><b>CSG-based ML-supported 3D Translation of Sketches into Game Assets for Game Designers</b></a><br>
-      <sub>The Visual Computer, 2025</sub><br><br>
-      <a href="https://spectraorder.github.io/CSG-3D-page/">Project</a>
-    </td>
-  </tr>
-</table>
+- **Do Agentic Policies Need to Look at Every Step? Geometric Abstraction for Reasoning and Action**  
+  <sub>CoRL 2026 Workshop on Agentic Robotics · [Project](https://geometric-abstraction.github.io/) · [arXiv](https://arxiv.org/abs/2611.05058)</sub>
+- **Clink! Chop! Thud! Learning Object Sounds from Real-World Interactions**  
+  <sub>ICCV 2025 · [Project](https://clink-chop-thud.github.io/) · [arXiv](https://arxiv.org/abs/2510.02313)</sub>
+- **Chimera: Compositional Image Generation using Part-based Concepting**  
+  <sub>Preprint · [Project](https://chimera-compositional-image-generation.vercel.app/) · [arXiv](https://arxiv.org/abs/2510.18083)</sub>
+- **CSG-based ML-supported 3D Translation of Sketches into Game Assets for Game Designers**  
+  <sub>The Visual Computer, 2025 · [Project](https://spectraorder.github.io/CSG-3D-page/)</sub>
 
 ### 🎓 Background
 
