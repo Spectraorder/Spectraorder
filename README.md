@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Yiming Chen 👋</h1>
 
 <p align="center">
-  <b>CS PhD student at Georgia Tech</b> · co-advised by <a href="https://www.siddkaramcheti.com/">Sidd Karamcheti</a> and <a href="https://faculty.cc.gatech.edu/~hays/">James Hays</a><br>
+  <b>ML PhD student at Georgia Tech</b> · co-advised by <a href="https://www.siddkaramcheti.com/">Sidd Karamcheti</a> and <a href="https://faculty.cc.gatech.edu/~hays/">James Hays</a><br>
   Building robots that understand, predict, and act in the physical world alongside people
 </p>
 
@@ -49,7 +49,7 @@
 
 | | |
 |---|---|
-| **Ph.D.** Computer Science | Georgia Tech · in progress |
+| **Ph.D.** Machine Learning | Georgia Tech · in progress |
 | **M.S.** Computer Science (ML) | Georgia Tech · advised by James Hays |
 | **B.S.** Computer Science & Mathematics | New York University · research with [Gizem Kayar](https://wp.nyu.edu/courantinstituteofmathematicalsciences-gizemk/) |
 | **Collaborations & industry** | Google DeepMind · NVIDIA · Amazon Web Services (intern) |
