@@ -7,7 +7,7 @@ SCH=$(cat logo_scholar.txt); ORC=$(cat logo_orcid.txt); GML=$(cat logo_gmail.txt
 GLOBE="data:image/svg+xml;base64,$(printf '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#c9d5ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>' | base64 -w0)"
 LNK="data:image/svg+xml;base64,$(printf '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#3b8ee8"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 4.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>' | base64 -w0)"
 
-H=296; FADE0=${FADE0:-76}   # blue starts fading right under the name
+H=240; FADE0=${FADE0:-76}   # blue starts fading right under the name
 line(){ b=$1; a=$2; l=$3; n=$(( (900+2*l)/l*2 + 2 )); q=$((l/4)); h=$((l/2)); d="M0,$b Q$q,$((b-a)) $h,$b"; x=$h; for ((i=0;i<n;i++)); do x=$((x+h)); d="$d T$x,$b"; done; echo "$d"; }
 
 # typing line
@@ -22,7 +22,7 @@ GAP=10; TOT=0; for w in "${BW[@]}"; do TOT=$((TOT+w)); done; TOT=$((TOT+GAP*4));
 
 {
 cat <<EOF
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 $H" width="900" height="$H" role="img" aria-label="Yiming Chen · Machine Learning PhD · Georgia Tech · Co-advised by Sidd Karamcheti and James Hays · Website, Google Scholar, LinkedIn, ORCID, Email">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 $H" width="900" height="$H" role="img" aria-label="Yiming Chen · Machine Learning PhD · Georgia Tech · Co-advised by Sidd Karamcheti and James Hays">
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#fff;text-anchor:middle;dominant-baseline:middle}
 .fi{opacity:0;animation:f 1.2s ease-in-out forwards}
@@ -63,7 +63,7 @@ cat <<EOF
 <path class="l" style="--l:-450px;animation-duration:19s;opacity:.34" d="$(line 150 18 450)"/>
 <path class="l" style="--l:-360px;animation-duration:11s;opacity:.28" d="$(line 182 14 360)"/>
 <path class="l" style="--l:-600px;animation-duration:24s;opacity:.40" d="$(line 214 20 600)"/>
-<path class="l" style="--l:-400px;animation-duration:16s;opacity:.30" d="$(line 246 12 400)"/>
+<path class="l" style="--l:-400px;animation-duration:16s;opacity:.30" d="$(line 228 12 400)"/>
 </g>
 <text class="n fi" x="450" y="58">Yiming Chen</text>
 <text class="d fi" x="450" y="102">Machine Learning PhD · Georgia Tech</text>
@@ -75,14 +75,5 @@ for i in 0 1 2; do L=${TW[$i]}; x=$((450 - L/2)); cat <<EOF
 <g id="c$i" class="c"><rect class="k" x="$((x+2))" y="$((TY-12))" width="2" height="24" fill="${TC[$i]}"/></g>
 EOF
 done
-echo '<g class="bd">'
-x=$BX
-for i in 0 1 2 3 4; do w=${BW[$i]}; lw=$((w-46)); cat <<EOF
-<rect x="$x" y="$BY" width="$w" height="32" rx="6" fill="#0d1117" fill-opacity=".6"/>
-<image x="$((x+12))" y="$((BY+8))" width="16" height="16" href="${BI[$i]}"/>
-<text class="b" x="$((x+34))" y="$((BY+17))" textLength="$lw" lengthAdjust="spacing">${BL[$i]}</text>
-EOF
-x=$((x+w+GAP)); done
-echo '</g>'
 echo '</svg>'
 } > "$OUT"
