@@ -38,32 +38,6 @@
   </tr>
 </table>
 
-### 📄 Selected work
-
-- **Do Agentic Policies Need to Look at Every Step? Geometric Abstraction for Reasoning and Action**  
-  <sub>CoRL 2026 Workshop on Agentic Robotics · [Project](https://geometric-abstraction.github.io/) · [arXiv](https://arxiv.org/abs/2611.05058)</sub>
-- **Clink! Chop! Thud! Learning Object Sounds from Real-World Interactions**  
-  <sub>ICCV 2025 · [Project](https://clink-chop-thud.github.io/) · [arXiv](https://arxiv.org/abs/2510.02313)</sub>
-- **Chimera: Compositional Image Generation using Part-based Concepting**  
-  <sub>Preprint · [Project](https://chimera-compositional-image-generation.vercel.app/) · [arXiv](https://arxiv.org/abs/2510.18083)</sub>
-- **CSG-based ML-supported 3D Translation of Sketches into Game Assets for Game Designers**  
-  <sub>The Visual Computer, 2025 · [Project](https://spectraorder.github.io/CSG-3D-page/)</sub>
-
-### 🛠 Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=py,pytorch,java,js,html,linux,git,latex&perline=8" alt="Python, PyTorch, Java, JavaScript, HTML, Linux, Git, LaTeX">
-</p>
-
-### 🎓 Background
-
-| | |
-|---|---|
-| **Ph.D.** Machine Learning | Georgia Tech · in progress |
-| **M.S.** Computer Science (ML) | Georgia Tech · advised by James Hays |
-| **B.S.** Computer Science & Mathematics | New York University · research with [Gizem Kayar](https://wp.nyu.edu/courantinstituteofmathematicalsciences-gizemk/) |
-| **Collaborations & industry** | Google DeepMind · NVIDIA · Amazon Web Services (intern) |
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Spectraorder&color=1f6feb&style=flat-square" alt="Profile views">
 </p>
