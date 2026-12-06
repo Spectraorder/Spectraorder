@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  Co-advised by <a href="https://www.siddkaramcheti.com/">Sidd Karamcheti</a> and <a href="https://faculty.cc.gatech.edu/~hays/">James Hays</a><br>
+  Co-advised by <a href="https://www.siddkaramcheti.com/">Sidd Karamcheti</a> and <a href="https://faculty.cc.gatech.edu/~hays/">James Hays</a> at <a href="https://www.gatech.edu/">Georgia Tech</a><br>
   Building robots that understand, predict, and act in the physical world alongside people
 </p>
 
