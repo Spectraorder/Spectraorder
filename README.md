@@ -1,7 +1,9 @@
-<h1 align="center">Hi, I'm Yiming Chen 👋</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=1f6feb&height=180&section=header&text=Yiming%20Chen&fontColor=ffffff&fontSize=52&fontAlignY=36&animation=fadeIn&desc=Machine%20Learning%20PhD%20%C2%B7%20Georgia%20Tech&descAlignY=58&descSize=18" width="100%" alt="Yiming Chen · Machine Learning PhD · Georgia Tech">
+</p>
 
 <p align="center">
-  <b>ML PhD student at Georgia Tech</b> · co-advised by <a href="https://www.siddkaramcheti.com/">Sidd Karamcheti</a> and <a href="https://faculty.cc.gatech.edu/~hays/">James Hays</a><br>
+  Co-advised by <a href="https://www.siddkaramcheti.com/">Sidd Karamcheti</a> and <a href="https://faculty.cc.gatech.edu/~hays/">James Hays</a><br>
   Building robots that understand, predict, and act in the physical world alongside people
 </p>
 
@@ -49,6 +51,15 @@
 <sub>More on <a href="https://yimingchen.net/">yimingchen.net</a></sub>
 <!-- NEWS:END -->
 
+### 🐍 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Spectraorder/Spectraorder/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/output/github-snake.svg" width="100%" alt="Contribution graph being eaten by a snake">
+</picture>
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Spectraorder&color=1f6feb&style=flat-square" alt="Profile views">
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1f6feb&height=100&section=footer" width="100%" alt="">
