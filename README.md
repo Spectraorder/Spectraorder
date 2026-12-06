@@ -1,8 +1,6 @@
 <p align="center">
-  <a href="https://yimingchen.net/"><img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/main/assets/banner.svg?v=5" width="100%" alt="Yiming Chen"></a>
+  <a href="https://yimingchen.net/"><img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/main/assets/banner.svg?v=6" width="100%" alt="Yiming Chen · Machine Learning PhD · Georgia Tech"></a>
 </p>
-
-<h3 align="center">Machine Learning PhD · <a href="https://www.gatech.edu/">Georgia Tech</a></h3>
 
 <p align="center">
   Co-advised by <a href="https://www.siddkaramcheti.com/">Sidd Karamcheti</a> and <a href="https://faculty.cc.gatech.edu/~hays/">James Hays</a><br>

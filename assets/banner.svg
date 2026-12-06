@@ -1,16 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Yiming Chen" viewBox="0 0 900 180" width="900" height="180">
-<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#fff;text-anchor:middle;dominant-baseline:middle;font-size:52px;font-weight:700;opacity:0;animation:f 1.2s ease-in-out forwards}@keyframes f{to{opacity:1}}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Yiming Chen · Machine Learning PhD · Georgia Tech">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#fff;text-anchor:middle;dominant-baseline:middle;opacity:0;animation:f 1.2s ease-in-out forwards}
+.n{font-size:52px;font-weight:700}
+.d{font-size:19px;font-weight:500;animation-delay:.2s}
+@keyframes f{to{opacity:1}}
 .l{fill:none;stroke:#fff;stroke-width:1.5;animation:s linear infinite}
 @keyframes s{to{transform:translateX(var(--l))}}
 </style>
-<clipPath id="r"><rect width="900" height="180" rx="12"/></clipPath>
-<g clip-path="url(#r)">
-<rect width="900" height="180" fill="#2949a8"/>
-<path class="l" style="--l:-300px;animation-duration:14s;opacity:.10" d="M0,110 Q75,96 150,110 T300,110 T450,110 T600,110 T750,110 T900,110 T1050,110 T1200,110 T1350,110 T1500,110 T1650,110 T1800,110 T1950,110"/>
-<path class="l" style="--l:-450px;animation-duration:19s;opacity:.16" d="M0,126 Q112,110 225,126 T450,126 T675,126 T900,126 T1125,126 T1350,126 T1575,126 T1800,126 T2025,126 T2250,126 T2475,126"/>
-<path class="l" style="--l:-360px;animation-duration:11s;opacity:.12" d="M0,142 Q90,130 180,142 T360,142 T540,142 T720,142 T900,142 T1080,142 T1260,142 T1440,142 T1620,142 T1800,142 T1980,142"/>
-<path class="l" style="--l:-600px;animation-duration:24s;opacity:.20" d="M0,156 Q150,138 300,156 T600,156 T900,156 T1200,156 T1500,156 T1800,156 T2100,156 T2400,156 T2700,156"/>
-<path class="l" style="--l:-400px;animation-duration:16s;opacity:.08" d="M0,170 Q100,160 200,170 T400,170 T600,170 T800,170 T1000,170 T1200,170 T1400,170 T1600,170 T1800,170 T2000,170 T2200,170"/>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fff"/><stop offset="0.6" stop-color="#fff"/><stop offset="1" stop-color="#000"/>
+</linearGradient>
+<mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="220"><rect width="900" height="220" fill="url(#g)"/></mask>
+<clipPath id="r"><rect width="900" height="240" rx="12"/></clipPath>
+</defs>
+<g mask="url(#m)" clip-path="url(#r)">
+<rect width="900" height="220" fill="#2949a8"/>
+<path class="l" style="--l:-300px;animation-duration:14s;opacity:.10" d="M0,120 Q75,106 150,120 T300,120 T450,120 T600,120 T750,120 T900,120 T1050,120 T1200,120 T1350,120 T1500,120 T1650,120 T1800,120 T1950,120"/>
+<path class="l" style="--l:-450px;animation-duration:19s;opacity:.16" d="M0,140 Q112,124 225,140 T450,140 T675,140 T900,140 T1125,140 T1350,140 T1575,140 T1800,140 T2025,140 T2250,140 T2475,140"/>
+<path class="l" style="--l:-360px;animation-duration:11s;opacity:.12" d="M0,158 Q90,146 180,158 T360,158 T540,158 T720,158 T900,158 T1080,158 T1260,158 T1440,158 T1620,158 T1800,158 T1980,158"/>
+<path class="l" style="--l:-600px;animation-duration:24s;opacity:.20" d="M0,176 Q150,158 300,176 T600,176 T900,176 T1200,176 T1500,176 T1800,176 T2100,176 T2400,176 T2700,176"/>
+<path class="l" style="--l:-400px;animation-duration:16s;opacity:.10" d="M0,194 Q100,184 200,194 T400,194 T600,194 T800,194 T1000,194 T1200,194 T1400,194 T1600,194 T1800,194 T2000,194 T2200,194"/>
 </g>
-<text x="450" y="68">Yiming Chen</text>
+<text class="n" x="450" y="66">Yiming Chen</text>
+<text class="d" x="450" y="116">Machine Learning PhD · Georgia Tech</text>
 </svg>
