@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><img src="https://capsule-render.vercel.app/api?type=waving&color=2949a8&height=180&section=header&text=Yiming%20Chen&fontColor=ffffff&fontSize=52&fontAlignY=36&animation=fadeIn&desc=Machine%20Learning%20PhD%20%C2%B7%20Georgia%20Tech&descAlignY=58&descSize=18" width="100%" alt="Yiming Chen · Machine Learning PhD · Georgia Tech"></picture>
+  <picture><img src="https://capsule-render.vercel.app/api?type=waving&color=2949a8&height=220&section=header&text=Yiming%20Chen&fontColor=ffffff&fontSize=52&fontAlignY=30&animation=fadeIn&desc=Machine%20Learning%20PhD%20%C2%B7%20Georgia%20Tech&descAlignY=55&descSize=18" width="100%" alt="Yiming Chen · Machine Learning PhD · Georgia Tech"></picture>
 </p>
 
 <p align="center">
