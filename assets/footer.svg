@@ -1,6 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="900" height="56" role="img" aria-label="">
-<g transform="translate(0,200) scale(1,-1)">
-<path fill="#2949a8" opacity="0.25" d="M0 0V190C150 175 300 198 450 185S750 170 900 192V0Z"><animate attributeName="d" dur="18s" begin="-12s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.333;0.667;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" values="M0 0V190C150 175 300 198 450 185S750 170 900 192V0Z;M0 0V182C150 198 300 178 450 195S750 196 900 180V0Z;M0 0V196C150 185 300 192 450 178S750 188 900 195V0Z;M0 0V190C150 175 300 198 450 185S750 170 900 192V0Z"/></path>
-<path fill="#2949a8" opacity="0.5" d="M0 0V178C150 195 300 160 450 180S750 195 900 175V0Z"><animate attributeName="d" dur="18s" begin="-6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.333;0.667;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" values="M0 0V178C150 195 300 160 450 180S750 195 900 175V0Z;M0 0V185C150 165 300 190 450 172S750 160 900 185V0Z;M0 0V170C150 188 300 175 450 190S750 175 900 168V0Z;M0 0V178C150 195 300 160 450 180S750 195 900 175V0Z"/></path>
-<path fill="#2949a8" d="M0 0V160C150 140 300 180 450 160S750 140 900 160V0Z"><animate attributeName="d" dur="18s" begin="0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.333;0.667;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" values="M0 0V160C150 140 300 180 450 160S750 140 900 160V0Z;M0 0V150C150 175 300 145 450 165S750 180 900 150V0Z;M0 0V170C150 150 300 170 450 150S750 165 900 170V0Z;M0 0V160C150 140 300 180 450 160S750 140 900 160V0Z"/></path>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 40" width="900" height="40" role="img" aria-label="">
+<style>.l{fill:none;stroke:#fff;stroke-width:1.5;animation:s linear infinite}@keyframes s{to{transform:translateX(var(--l))}}</style>
+<clipPath id="r"><rect width="900" height="40" rx="12"/></clipPath>
+<g clip-path="url(#r)">
+<rect width="900" height="40" fill="#2949a8"/>
+<path class="l" style="--l:-450px;animation-duration:19s;opacity:.16" d="M0,14 Q112,4 225,14 T450,14 T675,14 T900,14 T1125,14 T1350,14 T1575,14 T1800,14 T2025,14 T2250,14 T2475,14"/>
+<path class="l" style="--l:-360px;animation-duration:11s;opacity:.12" d="M0,22 Q90,14 180,22 T360,22 T540,22 T720,22 T900,22 T1080,22 T1260,22 T1440,22 T1620,22 T1800,22 T1980,22"/>
+<path class="l" style="--l:-600px;animation-duration:24s;opacity:.20" d="M0,30 Q150,18 300,30 T600,30 T900,30 T1200,30 T1500,30 T1800,30 T2100,30 T2400,30 T2700,30"/>
+</g>
+</svg>

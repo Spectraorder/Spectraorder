@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://yimingchen.net/"><img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/main/assets/banner.svg?v=4" width="100%" alt="Yiming Chen"></a>
+  <a href="https://yimingchen.net/"><img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/main/assets/banner.svg?v=5" width="100%" alt="Yiming Chen"></a>
 </p>
 
 <h3 align="center">Machine Learning PhD · <a href="https://www.gatech.edu/">Georgia Tech</a></h3>
@@ -64,4 +64,4 @@
   <picture><img src="https://komarev.com/ghpvc/?username=Spectraorder&color=2949a8&style=flat-square" alt="Profile views"></picture>
 </p>
 
-<picture><img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/main/assets/footer.svg?v=3" width="100%" alt=""></picture>
+<picture><img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/main/assets/footer.svg?v=5" width="100%" alt=""></picture>
