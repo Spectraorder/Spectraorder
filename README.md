@@ -38,6 +38,11 @@
   </tr>
 </table>
 
+### 📰 News
+
+<!-- NEWS:START -->
+<!-- NEWS:END -->
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Spectraorder&color=1f6feb&style=flat-square" alt="Profile views">
 </p>
