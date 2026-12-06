@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Builds the all-in-one profile banner: name, subtitle, intro, typing line, badges, drifting lines, bottom fade.
-# Usage: [TYPE_COLORS="#a #b #c"] gen_banner.sh OUT.svg   (run where logo_*.txt live)
+# Usage: [TYPE_COLORS="#a #b #c"] [PANEL= NAME_COLOR= SUB_COLOR= INTRO_COLOR= LINE_COLOR=] gen_banner.sh OUT.svg   (run where logo_*.txt live)
 set -e
 OUT=$1
 SCH=$(cat logo_scholar.txt); ORC=$(cat logo_orcid.txt); GML=$(cat logo_gmail.txt)
@@ -26,14 +26,14 @@ cat <<EOF
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#fff;text-anchor:middle;dominant-baseline:middle}
 .fi{opacity:0;animation:f 1.2s ease-in-out forwards}
-.n{font-size:52px;font-weight:700}
-.d{font-size:19px;font-weight:500;animation-delay:.15s}
+.n{font-size:52px;font-weight:700;fill:${NAME_COLOR:-#fff}}
+.d{font-size:19px;fill:${SUB_COLOR:-#fff};font-weight:500;animation-delay:.15s}
 .i{font-size:15px;fill:${INTRO_COLOR:-#fff};opacity:0;animation:fi 1.2s ease-in-out .3s forwards}
 .b{font-size:14px;text-anchor:start}
 .bd{opacity:0;animation:f 1.2s ease-in-out .45s forwards}
 @keyframes f{to{opacity:1}}
 @keyframes fi{to{opacity:.88}}
-.l{fill:none;stroke:#fff;stroke-width:1.5;animation:s linear infinite}
+.l{fill:none;stroke:${LINE_COLOR:-#fff};stroke-width:1.5;animation:s linear infinite}
 @keyframes s{to{transform:translateX(var(--l))}}
 .ty{font-size:20px;font-weight:600;text-anchor:start}
 .r,.c{transform-box:fill-box;transform-origin:0 50%;animation-duration:12s;animation-iteration-count:infinite}
@@ -58,7 +58,7 @@ for i in 0 1 2; do L=${TW[$i]}; x=$((450 - L/2)); echo "<clipPath id=\"k$i\"><re
 cat <<EOF
 </defs>
 <g mask="url(#m)" clip-path="url(#rc)">
-<rect width="900" height="$H" fill="#2949a8"/>
+<rect width="900" height="$H" fill="${PANEL:-#2949a8}"/>
 <path class="l" style="--l:-300px;animation-duration:14s;opacity:.24" d="$(line 120 16 300)"/>
 <path class="l" style="--l:-450px;animation-duration:19s;opacity:.34" d="$(line 150 18 450)"/>
 <path class="l" style="--l:-360px;animation-duration:11s;opacity:.28" d="$(line 182 14 360)"/>

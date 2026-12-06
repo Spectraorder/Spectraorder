@@ -2,14 +2,14 @@
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#fff;text-anchor:middle;dominant-baseline:middle}
 .fi{opacity:0;animation:f 1.2s ease-in-out forwards}
-.n{font-size:52px;font-weight:700}
-.d{font-size:19px;font-weight:500;animation-delay:.15s}
-.i{font-size:15px;fill:#13204a;opacity:0;animation:fi 1.2s ease-in-out .3s forwards}
+.n{font-size:52px;font-weight:700;fill:#2949a8}
+.d{font-size:19px;fill:#1f2328;font-weight:500;animation-delay:.15s}
+.i{font-size:15px;fill:#4b5565;opacity:0;animation:fi 1.2s ease-in-out .3s forwards}
 .b{font-size:14px;text-anchor:start}
 .bd{opacity:0;animation:f 1.2s ease-in-out .45s forwards}
 @keyframes f{to{opacity:1}}
 @keyframes fi{to{opacity:.88}}
-.l{fill:none;stroke:#fff;stroke-width:1.5;animation:s linear infinite}
+.l{fill:none;stroke:#2949a8;stroke-width:1.5;animation:s linear infinite}
 @keyframes s{to{transform:translateX(var(--l))}}
 .ty{font-size:20px;font-weight:600;text-anchor:start}
 .r,.c{transform-box:fill-box;transform-origin:0 50%;animation-duration:12s;animation-iteration-count:infinite}
@@ -37,7 +37,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <clipPath id="k2"><rect id="r2" class="r" x="285" y="176" width="330" height="40"/></clipPath>
 </defs>
 <g mask="url(#m)" clip-path="url(#rc)">
-<rect width="900" height="240" fill="#2949a8"/>
+<rect width="900" height="240" fill="#e3e9fb"/>
 <path class="l" style="--l:-300px;animation-duration:14s;opacity:.24" d="M0,120 Q75,104 150,120 T300,120 T450,120 T600,120 T750,120 T900,120 T1050,120 T1200,120 T1350,120 T1500,120 T1650,120 T1800,120 T1950,120"/>
 <path class="l" style="--l:-450px;animation-duration:19s;opacity:.34" d="M0,150 Q112,132 225,150 T450,150 T675,150 T900,150 T1125,150 T1350,150 T1575,150 T1800,150 T2025,150 T2250,150 T2475,150"/>
 <path class="l" style="--l:-360px;animation-duration:11s;opacity:.28" d="M0,182 Q90,168 180,182 T360,182 T540,182 T720,182 T900,182 T1080,182 T1260,182 T1440,182 T1620,182 T1800,182 T1980,182"/>
@@ -48,10 +48,10 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 <text class="d fi" x="450" y="102">Machine Learning PhD · Georgia Tech</text>
 <text class="i" x="450" y="138">Co-advised by Sidd Karamcheti and James Hays at Georgia Tech</text>
 <text class="i" x="450" y="160">Building robots that understand, predict, and act in the physical world alongside people</text>
-<text class="ty" x="275" y="196" textLength="350" lengthAdjust="spacing" fill="#1e3a8a" style="fill:#1e3a8a" clip-path="url(#k0)">World models &amp; world action models</text>
-<g id="c0" class="c"><rect class="k" x="277" y="184" width="2" height="24" fill="#1e3a8a"/></g>
-<text class="ty" x="285" y="196" textLength="330" lengthAdjust="spacing" fill="#0f5f58" style="fill:#0f5f58" clip-path="url(#k1)">Object-centric 3D representations</text>
-<g id="c1" class="c"><rect class="k" x="287" y="184" width="2" height="24" fill="#0f5f58"/></g>
-<text class="ty" x="285" y="196" textLength="330" lengthAdjust="spacing" fill="#8a3f05" style="fill:#8a3f05" clip-path="url(#k2)">Robots that work alongside people</text>
-<g id="c2" class="c"><rect class="k" x="287" y="184" width="2" height="24" fill="#8a3f05"/></g>
+<text class="ty" x="275" y="196" textLength="350" lengthAdjust="spacing" fill="#2949a8" style="fill:#2949a8" clip-path="url(#k0)">World models &amp; world action models</text>
+<g id="c0" class="c"><rect class="k" x="277" y="184" width="2" height="24" fill="#2949a8"/></g>
+<text class="ty" x="285" y="196" textLength="330" lengthAdjust="spacing" fill="#0f766e" style="fill:#0f766e" clip-path="url(#k1)">Object-centric 3D representations</text>
+<g id="c1" class="c"><rect class="k" x="287" y="184" width="2" height="24" fill="#0f766e"/></g>
+<text class="ty" x="285" y="196" textLength="330" lengthAdjust="spacing" fill="#b45309" style="fill:#b45309" clip-path="url(#k2)">Robots that work alongside people</text>
+<g id="c2" class="c"><rect class="k" x="287" y="184" width="2" height="24" fill="#b45309"/></g>
 </svg>

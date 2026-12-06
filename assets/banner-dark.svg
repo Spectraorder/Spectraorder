@@ -2,8 +2,8 @@
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#fff;text-anchor:middle;dominant-baseline:middle}
 .fi{opacity:0;animation:f 1.2s ease-in-out forwards}
-.n{font-size:52px;font-weight:700}
-.d{font-size:19px;font-weight:500;animation-delay:.15s}
+.n{font-size:52px;font-weight:700;fill:#fff}
+.d{font-size:19px;fill:#fff;font-weight:500;animation-delay:.15s}
 .i{font-size:15px;fill:#fff;opacity:0;animation:fi 1.2s ease-in-out .3s forwards}
 .b{font-size:14px;text-anchor:start}
 .bd{opacity:0;animation:f 1.2s ease-in-out .45s forwards}
