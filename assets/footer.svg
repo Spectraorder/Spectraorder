@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 70" width="900" height="70" role="img" aria-label="">
+<style>
+.w{animation:drift 18s linear infinite}
+.w2{animation-duration:26s}
+@keyframes drift{to{transform:translateX(-900px)}}
+</style>
+<g class="w w2" opacity=".55"><path fill="#2949a8" d="M0,22 C150,0 300,44 450,22 S750,0 900,22 C1050,44 1200,0 1350,22 S1650,44 1800,22 V70 H0 Z"/></g>
+<g class="w"><path fill="#2949a8" d="M0,40 C150,62 300,18 450,40 S750,62 900,40 C1050,18 1200,62 1350,40 S1650,18 1800,40 V70 H0 Z"/></g>
+</svg>

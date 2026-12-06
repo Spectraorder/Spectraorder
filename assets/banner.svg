@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="900" height="190" role="img" aria-label="Yiming Chen · Machine Learning PhD · Georgia Tech">
+<style>
+text{font-family:Poppins,"Segoe UI",-apple-system,Helvetica,Arial,sans-serif;fill:#fff;text-anchor:middle}
+.n{font-size:54px;font-weight:600}
+.d{font-size:19px;font-weight:500;opacity:.92}
+.f{opacity:0;animation:in .9s cubic-bezier(.22,1,.36,1) forwards}
+.d.f{animation-delay:.25s}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.w{animation:drift 18s linear infinite}
+.w2{animation-duration:26s}
+@keyframes drift{to{transform:translateX(-900px)}}
+</style>
+<g class="w w2" opacity=".55"><path fill="#2949a8" transform="translate(0,22)" d="M0,150 C150,180 300,120 450,150 S750,180 900,150 C1050,120 1200,180 1350,150 S1650,120 1800,150 V-22 H0 Z"/></g>
+<g class="w"><path fill="#2949a8" d="M0,150 C150,120 300,180 450,150 S750,120 900,150 C1050,180 1200,120 1350,150 S1650,180 1800,150 V0 H0 Z"/></g>
+<text class="n f" x="450" y="80">Yiming Chen</text>
+<text class="d f" x="450" y="122">Machine Learning PhD · Georgia Tech</text>
+</svg>

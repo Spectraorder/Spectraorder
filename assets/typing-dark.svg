@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="44" viewBox="0 0 520 44" role="img" aria-label="World models and world action models · Object-centric 3D representations · Robots that work alongside people">
+<style>
+text{font-family:Poppins,"Segoe UI",-apple-system,Helvetica,Arial,sans-serif;font-size:20px;font-weight:500;dominant-baseline:middle}
+.r,.c{transform-box:fill-box;transform-origin:0 50%;animation-duration:12s;animation-iteration-count:infinite}
+#r0{animation-name:t0;animation-delay:0s;transform:scaleX(0)}
+#c0{animation-name:m0;animation-delay:0s;opacity:0}
+@keyframes t0{0%{transform:scaleX(0);animation-timing-function:steps(34,end)}11%{transform:scaleX(1)}27%{transform:scaleX(1);animation-timing-function:steps(34,end)}31%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+@keyframes m0{0%{opacity:1;transform:translateX(0);animation-timing-function:steps(34,end)}11%{transform:translateX(350px)}27%{transform:translateX(350px);animation-timing-function:steps(34,end)}31%{opacity:1;transform:translateX(0)}31.1%{opacity:0}100%{opacity:0}}
+#r1{animation-name:t1;animation-delay:4s;transform:scaleX(0)}
+#c1{animation-name:m1;animation-delay:4s;opacity:0}
+@keyframes t1{0%{transform:scaleX(0);animation-timing-function:steps(33,end)}11%{transform:scaleX(1)}27%{transform:scaleX(1);animation-timing-function:steps(33,end)}31%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+@keyframes m1{0%{opacity:1;transform:translateX(0);animation-timing-function:steps(33,end)}11%{transform:translateX(330px)}27%{transform:translateX(330px);animation-timing-function:steps(33,end)}31%{opacity:1;transform:translateX(0)}31.1%{opacity:0}100%{opacity:0}}
+#r2{animation-name:t2;animation-delay:8s;transform:scaleX(0)}
+#c2{animation-name:m2;animation-delay:8s;opacity:0}
+@keyframes t2{0%{transform:scaleX(0);animation-timing-function:steps(33,end)}11%{transform:scaleX(1)}27%{transform:scaleX(1);animation-timing-function:steps(33,end)}31%{transform:scaleX(0)}100%{transform:scaleX(0)}}
+@keyframes m2{0%{opacity:1;transform:translateX(0);animation-timing-function:steps(33,end)}11%{transform:translateX(330px)}27%{transform:translateX(330px);animation-timing-function:steps(33,end)}31%{opacity:1;transform:translateX(0)}31.1%{opacity:0}100%{opacity:0}}
+.b{animation:blink 1s steps(1,end) infinite}
+@keyframes blink{50%{opacity:0}}
+</style>
+<clipPath id="k0"><rect id="r0" class="r" x="85" y="0" width="350" height="44"/></clipPath>
+<text x="85" y="23" textLength="350" lengthAdjust="spacing" fill="#9db1ff" clip-path="url(#k0)">World models &amp; world action models</text>
+<g id="c0" class="c"><rect class="b" x="87" y="11" width="2" height="24" fill="#9db1ff"/></g>
+<clipPath id="k1"><rect id="r1" class="r" x="95" y="0" width="330" height="44"/></clipPath>
+<text x="95" y="23" textLength="330" lengthAdjust="spacing" fill="#5eead4" clip-path="url(#k1)">Object-centric 3D representations</text>
+<g id="c1" class="c"><rect class="b" x="97" y="11" width="2" height="24" fill="#5eead4"/></g>
+<clipPath id="k2"><rect id="r2" class="r" x="95" y="0" width="330" height="44"/></clipPath>
+<text x="95" y="23" textLength="330" lengthAdjust="spacing" fill="#f0b45b" clip-path="url(#k2)">Robots that work alongside people</text>
+<g id="c2" class="c"><rect class="b" x="97" y="11" width="2" height="24" fill="#f0b45b"/></g>
+</svg>

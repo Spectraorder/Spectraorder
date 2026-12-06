@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://yimingchen.net/"><img src="https://capsule-render.vercel.app/api?type=waving&color=2949a8&height=220&section=header&text=Yiming%20Chen&fontColor=ffffff&fontSize=52&fontAlignY=30&animation=fadeIn&desc=Machine%20Learning%20PhD%20%C2%B7%20Georgia%20Tech&descAlignY=55&descSize=18" width="100%" alt="Yiming Chen · Machine Learning PhD · Georgia Tech"></a>
+  <a href="https://yimingchen.net/"><img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/main/assets/banner.svg" width="100%" alt="Yiming Chen · Machine Learning PhD · Georgia Tech"></a>
 </p>
 
 <p align="center">
@@ -9,8 +9,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&pause=1200&color=9DB1FF&center=true&vCenter=true&width=520&lines=World+models+%26+world+action+models;Object-centric+3D+representations;Robots+that+work+alongside+people">
-    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&pause=1200&color=2949A8&center=true&vCenter=true&width=520&lines=World+models+%26+world+action+models;Object-centric+3D+representations;Robots+that+work+alongside+people" alt="World models and world action models · Object-centric 3D representations · Robots that work alongside people">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Spectraorder/Spectraorder/main/assets/typing-dark.svg">
+    <img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/main/assets/typing-light.svg" width="520" alt="World models and world action models · Object-centric 3D representations · Robots that work alongside people">
   </picture>
 </p>
 
@@ -62,4 +62,4 @@
   <picture><img src="https://komarev.com/ghpvc/?username=Spectraorder&color=2949a8&style=flat-square" alt="Profile views"></picture>
 </p>
 
-<picture><img src="https://capsule-render.vercel.app/api?type=waving&color=2949a8&height=100&section=footer" width="100%" alt=""></picture>
+<picture><img src="https://raw.githubusercontent.com/Spectraorder/Spectraorder/main/assets/footer.svg" width="100%" alt=""></picture>
