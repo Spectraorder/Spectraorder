@@ -6,6 +6,10 @@
 </p>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&pause=1200&color=1F6FEB&center=true&vCenter=true&width=520&lines=World+models+%26+world+action+models;Object-centric+3D+representations;Robots+that+work+alongside+people" alt="World models and world action models · Object-centric 3D representations · Robots that work alongside people">
+</p>
+
+<p align="center">
   <a href="https://yimingchen.net/"><img src="https://img.shields.io/badge/Website-yimingchen.net-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://scholar.google.com/citations?user=YnFTpL8AAAAJ"><img src="https://img.shields.io/badge/Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
   <a href="https://www.linkedin.com/in/yiming-chen-b8447122a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -44,6 +48,12 @@
   <sub>Preprint · [Project](https://chimera-compositional-image-generation.vercel.app/) · [arXiv](https://arxiv.org/abs/2510.18083)</sub>
 - **CSG-based ML-supported 3D Translation of Sketches into Game Assets for Game Designers**  
   <sub>The Visual Computer, 2025 · [Project](https://spectraorder.github.io/CSG-3D-page/)</sub>
+
+### 🛠 Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,java,js,html,linux,git,latex&perline=8" alt="Python, PyTorch, Java, JavaScript, HTML, Linux, Git, LaTeX">
+</p>
 
 ### 🎓 Background
 
