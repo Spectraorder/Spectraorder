@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Builds the all-in-one profile banner: name, subtitle, intro, typing line, badges, drifting lines, bottom fade.
-# Usage: [TYPE_COLORS="#a #b #c"] [PANEL= NAME_COLOR= SUB_COLOR= INTRO_COLOR= LINE_COLOR=] gen_banner.sh OUT.svg   (run where logo_*.txt live)
+# Usage: [TYPE_COLORS="#a #b #c"] [PANEL= NAME_COLOR= SUB_COLOR= INTRO_COLOR= LINE_COLOR= HL_COLOR=] gen_banner.sh OUT.svg   (run where logo_*.txt live)
 set -e
 OUT=$1
 SCH=$(cat logo_scholar.txt); ORC=$(cat logo_orcid.txt); GML=$(cat logo_gmail.txt)
@@ -29,6 +29,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,san
 .n{font-size:52px;font-weight:700;fill:${NAME_COLOR:-#fff}}
 .d{font-size:19px;fill:${SUB_COLOR:-#fff};font-weight:500;animation-delay:.15s}
 .i{font-size:15px;fill:${INTRO_COLOR:-#fff};opacity:0;animation:fi 1.2s ease-in-out .3s forwards}
+.h{fill:${HL_COLOR:-#9ee6ff};font-weight:600}
 .b{font-size:14px;text-anchor:start}
 .bd{opacity:0;animation:f 1.2s ease-in-out .45s forwards}
 @keyframes f{to{opacity:1}}
@@ -66,8 +67,8 @@ cat <<EOF
 <path class="l" style="--l:-400px;animation-duration:16s;opacity:.30" d="$(line 228 12 400)"/>
 </g>
 <text class="n fi" x="450" y="58">Yiming Chen</text>
-<text class="d fi" x="450" y="102">Machine Learning PhD · Georgia Tech</text>
-<text class="i" x="450" y="138">Co-advised by Sidd Karamcheti and James Hays at Georgia Tech</text>
+<text class="d fi" x="450" y="102">Machine Learning PhD · <tspan class="h">Georgia Tech</tspan></text>
+<text class="i" x="450" y="138">Co-advised by <tspan class="h">Sidd Karamcheti</tspan> and <tspan class="h">James Hays</tspan> at <tspan class="h">Georgia Tech</tspan></text>
 <text class="i" x="450" y="160">Building robots that understand, predict, and act in the physical world alongside people</text>
 EOF
 for i in 0 1 2; do L=${TW[$i]}; x=$((450 - L/2)); cat <<EOF
